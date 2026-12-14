@@ -2,6 +2,9 @@
 
 Code-only repository implementing a **monotonic, physics-guided hierarchical Bayesian model** (PyMC) for predicting intact rock static Young's modulus ($E$) with calibrated uncertainty, variance decomposition, out-of-distribution (OOD) detection, and **exact conditional Normal-Normal conjugate few-shot site calibration**.
 
+![Hierarchical Bayesian Rock Modulus Calibration Demo](docs/demo_figure.png)
+*Synthetic demonstration: unseen-site parity with 90% posterior intervals (left) and exact Normal-Normal conjugate RMSE/MPIW contraction as local calibration cores $k$ increase (right).*
+
 ## Key Features
 - **Monotonic Physics Priors:** `HalfNormal` positive slopes on $\ln E_{\text{dyn}}$, $\ln \sigma_c$, and $\ln I_{s(50)}$ prevent unphysical negative elasticity relationships.
 - **Hierarchical Variance Decomposition:** Separates residual lithology variance ($\tau^2$), inter-laboratory/regional variance ($\sigma_{\text{lab}}^2$), and aleatoric noise ($\sigma^2$).
