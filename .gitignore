@@ -1,0 +1,32 @@
+# Strictly block manuscripts, academic drafts, and office documents
+*.docx
+*.doc
+*.pdf
+*.tex
+*.bib
+*.pptx
+*.rtf
+
+# Block private/unpublished raw datasets and model outputs
+*.xlsx
+*.xls
+*.csv
+output*/
+figures*/
+cache*/
+*.pkl
+*.joblib
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+.DS_Store
+Thumbs.db
