@@ -2,7 +2,6 @@
 """
 Physics-Guided Hierarchical Bayesian Model for Intact Rock Young's Modulus (E)
 
-Upgraded release version:
 - Cross-platform (no hardcoded Windows compiler paths)
 - Monotonic HalfNormal physics slopes on log(E_dyn), log(sigma_c), log(Is50)
 - Exact conditional Normal-Normal conjugate few-shot site calibration
